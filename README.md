@@ -51,14 +51,12 @@ Hriday Chhaochharia - hridaychh
 ## Installation Instructions
 - Clone the Project from GitHub to your local repository.
 - Create a .env file in the project directory.
-- Fill in the correct environment variables in the .env file corresponding to the .env.template file. (You can find temporary .env files [here](https://docs.google.com/document/d/1lAfy1HOj_1hAgsB34hC2Ef0vrUziLUotw0me-yYG4-A/edit?usp=sharing))
+- Fill in the correct environment variables in the .env file corresponding to the .env.template file. You need your own keys for [NewsAPI](https://newsapi.org), [Cohere](https://cohere.com) and a MongoDB database.
 - Make sure all maven dependencies are installed if they have not been installed automatically.
 
 ## Usage Guide
 - Navigate to src/main/java/app/MainApplication.java and run the file.
-- A browser tab will open on your computer asking you to log in to a Gmail account. Log in with the following credentials:
-  - email: newsbuddyapp@gmail.com
-  - password: CSC207project
+- A browser tab will open asking you to log in to the Gmail account the app sends from. Use an account of your own.
 - Agree to the requested permissions displayed on the browser.
 - The browser will then display that the user may continue back to the application. Open the application window.
 - Click [here](https://youtu.be/pXDVigbl1DE) for a visual guide.
